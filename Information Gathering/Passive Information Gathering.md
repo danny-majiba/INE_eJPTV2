@@ -29,13 +29,13 @@ La collecte passive d’informations est une étape cruciale lors d’un test d�
 host domaine.com
 ```
 
-![host.jpg](host.jpg)
+![host.jpg](image/host.jpg)
 
 - Robots.txt
 
 **`robots.txt`** est un fichier placé à la racine d’un site web qui indique aux robots d’indexation les pages ou répertoires qu’ils peuvent explorer. Ces consignes sont publiques et ne protègent pas l’accès aux contenus.
 
-![Robots.jpg](Robots.jpg)
+![Robots.jpg](image/Robots.jpg)
 
 #### Sitemap.xml
 
@@ -47,7 +47,7 @@ Search ingenering
 https://domaine.com/sitemap.xml
 ```
 
-![Sitemap.jpg](Sitemap.jpg)
+![Sitemap.jpg](image/Sitemap.jpg)
 
 Deux extension a installer dans le navigateur pour connaitre la technologie utiliser sur un site web
 
@@ -58,13 +58,13 @@ Deux extension a installer dans le navigateur pour connaitre la technologie util
 
 **BuiltWith** est un service en ligne qui aide à identifier les technologies utilisées par un site web, comme son CMS, ses outils d’analyse, ses serveurs ou ses bibliothèques JavaScript.
 
-![Screenshot 2026-11-28 034104.png](Screenshot_2026-11-28_034104.png)
+![Screenshot 2026-11-28 034104.png](image/Screenshot_2026-11-28_034104.png)
 
 #### Wappalyzer
 
 **Wappalyzer** est un outil qui détecte les technologies utilisées par un site web, comme son CMS, son serveur web, ses bibliothèques JavaScript ou ses outils d’analyse.
 
-![wappalyzer.png](wappalyzer.png)
+![wappalyzer.png](image/wappalyzer.png)
 
 #### Whatweb
 
@@ -74,19 +74,19 @@ Deux extension a installer dans le navigateur pour connaitre la technologie util
 whatweb domaine.com
 ```
 
-![Whatweb.jpg](Whatweb.jpg)
+![Whatweb.jpg](image/Whatweb.jpg)
 
 #### httrack
 
 un outil qui permet de copier un site web pour analyser en profondeur le code source
 
-![httrack.jpg](httrack.jpg)
+![httrack.jpg](image/httrack.jpg)
 
 #### Whois
 
 **WHOIS** est un service qui permet de consulter les informations publiques d’enregistrement d’un nom de domaine ou d’une adresse IP, comme le registrar, les dates d’enregistrement et parfois les coordonnées associées. Les données disponibles varient selon les règles de confidentialité et le registre concerné.  
 
-![whois.jpg](whois.jpg)
+![whois.jpg](image/whois.jpg)
 
 Rechercher en ligne via le site: 
 
@@ -111,7 +111,7 @@ commande line :
 dnsrecon -d domaine.com
 ```
 
-![resultat](Dnsrecon.jpg)
+![resultat](image/Dnsrecon.jpg)
 
 resultat
 
@@ -129,7 +129,7 @@ dnsdumpster.com
 wafw00f domaine.com
 ```
 
-![wafw00f.jpg](wafw00f.jpg)
+![wafw00f.jpg](image/wafw00f.jpg)
 
 ### Enumerations de sous domaine avec sublist3r
 
@@ -145,7 +145,7 @@ Search ingenering
 sublist3r -d domaine.com -e google,yahoo
 ```
 
-![Sublist3r.jpg](Sublist3r.jpg)
+![Sublist3r.jpg](image/Sublist3r.jpg)
 
 ### Google Dorks
 
